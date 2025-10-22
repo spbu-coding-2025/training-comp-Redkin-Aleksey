@@ -5,4 +5,4 @@ SRCDIR="$ROOTDIR/src"
 BUILDDIR="$ROOTDIR/build"
 
 # Расположите свою команду на следующей строке
-gcc ../build/main.o  -lm -o ../build/main
+gcc $BUILDDIR/main.o  -lm -o $BUILDDIR/main
